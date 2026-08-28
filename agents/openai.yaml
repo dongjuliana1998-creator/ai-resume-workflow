@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 简历定制工作流"
+  short_description: "从 JD 分析、事实访谈到可投递 PDF 的可复用简历工作流"
+  default_prompt: "请按本工作流先分析 JD、追问事实，再生成并质检一份可投递简历。"
